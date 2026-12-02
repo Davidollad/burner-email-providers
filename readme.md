@@ -12,7 +12,17 @@ Please send a PR with any new ones you find.
 
 * [Disposable](https://github.com/0x19/disposable)
 * [Disposable Email Detector](https://www.disposable-email-detector.com)
+* [Firefox Relay](https://github.com/mozilla/fx-private-relay)
 * [Verifier](https://verifier.meetchopra.com/)
+
+
+## Services
+
+### Free tier
+
+* [Firefox Relay](https://relay.firefox.com/)
+
+
 
 ## Libraries
 
@@ -41,3 +51,7 @@ Please send a PR with any new ones you find.
 ## Host your own
 
 * [Docker](https://hub.docker.com/r/emailhippo/dea-id-community-api-wesbos-v1)
+
+## Related links
+
+* [otm-detector](https://github.com/Short-io/otm-detector) - tries to find new burner email provider domains by checking MX records
